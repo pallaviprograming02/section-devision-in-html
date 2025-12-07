@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Section devision</title>
+</head>
+<body>
+    <div></div>	Division or Section of Page Content
+<span></span>	Section of text within other content
+<p></p>	Paragraph of Text
+<br>	Line Break
+<hr>	Basic Horizontal Line
+These are the tags used to divide your page up into sections
+</body>
+</html>
